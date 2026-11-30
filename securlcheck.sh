@@ -3,9 +3,10 @@
 # leaks in its 302 redirect (no auth needed). categoryid is a bitfield.
 PROXY="${SECURLY_PROXY:-67.226.221.106}"   # 67.226.221.106 USWest / 204.110.222.11 USEast
 declare -A BITS=(
-  [0x1]="Search Engines" [0x8]="Inappropriate Adult Content" [0x20]="Gambling"
-  [0x40]="Other Adult Content" [0x80]="Social/Chat" [0x100]="Anonymous Proxies"
-  [0x2000]="Social Networking" [0x8000]="Streaming Media" [0x10000]="Games"
+  [0x1]="Search Engines" [0x8]="Inappropriate Adult Content" [0x10]="Drugs/Alcohol"
+  [0x20]="Gambling" [0x40]="Other Adult Content" [0x80]="Social Media"
+  [0x100]="Anonymous Proxies" [0x200]="Chat/Messaging" [0x2000]="Social Networking"
+  [0x4000]="Web Ads" [0x8000]="Streaming Media" [0x10000]="Games"
   [0x880000]="Education" [0x40000000000]="Shopping" [0x80000000]="Reference"
 )
 for d in "$@"; do
